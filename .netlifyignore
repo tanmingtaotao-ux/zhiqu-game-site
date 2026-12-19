@@ -1,0 +1,9 @@
+node_modules/
+package.json
+package-lock.json
+.git/
+.gitignore
+bin/
+.gh-bin
+游戏访问二维码.png
+一键更新发布.command
