@@ -1,0 +1,4 @@
+# 依赖（Netlify 构建目录需存在；本项目为纯静态站点，无构建步骤）
+node_modules/
+.netlify/
+.DS_Store
